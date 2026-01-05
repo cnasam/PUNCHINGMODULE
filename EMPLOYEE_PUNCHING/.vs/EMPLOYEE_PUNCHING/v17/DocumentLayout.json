@@ -1,0 +1,401 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\postpunchingdetails\\postpunchingdetailsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\postpunchingdetails\\postpunchingdetailsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\brachregistrationrequest\\branchregrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\brachregistrationrequest\\branchregrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\dateformat\\datefunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\dateformat\\datefunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\brachregistrationapprove\\branchregistrationapproveapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\brachregistrationapprove\\branchregistrationapproveapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\baseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\baseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\sakila1\\modelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\sakila1\\modelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodel\\modelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodel\\modelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\brachregrecomentation\\branchregrecomentationapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\brachregrecomentation\\branchregrecomentationapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\employeelogin\\employeeloginapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\employeelogin\\employeeloginapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\getbranchname\\getbranchnameapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\getbranchname\\getbranchnameapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\getbranchregrecomentation\\getbranchregrecomentationapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\getbranchregrecomentation\\getbranchregrecomentationapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\getbranchrequestdetails\\getbranchrequestdetailsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\getbranchrequestdetails\\getbranchrequestdetailsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\getfirmname\\getfirmnameapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\getfirmname\\getfirmnameapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\getpunchingdetails\\getpunchingdetailsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\getpunchingdetails\\getpunchingdetailsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\punchsplash\\punchingsplashapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\punchsplash\\punchingsplashapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\registrationsplash\\registrationapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\registrationsplash\\registrationapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\rejectrequest\\rejectrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\rejectrequest\\rejectrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\dateformat\\gomonth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\dateformat\\gomonth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|d:\\punchingmodule_uat\\macom_punchinglive\\employee_punching\\employee_punching\\employeemodelclass\\postpunchingdetails\\postpunchingdetailsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA3D6780-3665-4FD5-BF9D-669875AAFCED}|EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj|solutionrelative:employee_punching\\employeemodelclass\\postpunchingdetails\\postpunchingdetailsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BranchRegistrationApproveApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegistrationApprove\\BranchRegistrationApproveApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegistrationApprove\\BranchRegistrationApproveApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegistrationApprove\\BranchRegistrationApproveApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegistrationApprove\\BranchRegistrationApproveApi.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAEAAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:56:31.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DateFunctions.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\DateFormat\\DateFunctions.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\DateFormat\\DateFunctions.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\DateFormat\\DateFunctions.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\DateFormat\\DateFunctions.cs",
+              "ViewState": "AQIAAJEAAAAAAAAAAAAcwHEAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T08:45:37.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PostPunchingDetailsApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\PostPunchingDetails\\PostPunchingDetailsApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\PostPunchingDetails\\PostPunchingDetailsApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\PostPunchingDetails\\PostPunchingDetailsApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\PostPunchingDetails\\PostPunchingDetailsApi.cs",
+              "ViewState": "AQIAACgEAAAAAAAAAAAwwAYAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T09:06:22.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BranchRegRequestApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegistrationRequest\\BranchRegRequestApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegistrationRequest\\BranchRegRequestApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegistrationRequest\\BranchRegRequestApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegistrationRequest\\BranchRegRequestApi.cs",
+              "ViewState": "AQIAAGoAAAAAAAAAAAAAACkAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:55:22.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.Config",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\App.Config",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\App.Config",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\App.Config",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\App.Config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-11T05:47:30.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\BaseApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\BaseApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\BaseApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\BaseApi.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAAwFkAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T04:34:58.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\Program.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\Program.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\Program.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\Program.cs",
+              "ViewState": "AQIAAAYDAAAAAAAAAAAAACQDAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:55:22.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ModelContext.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\Sakila1\\ModelContext.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\Sakila1\\ModelContext.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\Sakila1\\ModelContext.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\Sakila1\\ModelContext.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAIwFkAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:53:54.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModelContext.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModel\\ModelContext.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModel\\ModelContext.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModel\\ModelContext.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModel\\ModelContext.cs",
+              "ViewState": "AQIAAIcAAAAAAAAAAAAYwHEAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:58:44.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BranchRegRecomentationApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegRecomentation\\BranchRegRecomentationApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegRecomentation\\BranchRegRecomentationApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegRecomentation\\BranchRegRecomentationApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\BrachRegRecomentation\\BranchRegRecomentationApi.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAAABgAAABfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:55:22.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeLoginApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\EmployeeLogin\\EmployeeLoginApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\EmployeeLogin\\EmployeeLoginApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\EmployeeLogin\\EmployeeLoginApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\EmployeeLogin\\EmployeeLoginApi.cs",
+              "ViewState": "AQIAANwAAAAAAAAAAAAcwJUAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T08:53:20.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetBranchNameApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchName\\GetBranchNameApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchName\\GetBranchNameApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchName\\GetBranchNameApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchName\\GetBranchNameApi.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAwwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:53:33.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetBranchRegRecomentationApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchRegRecomentation\\GetBranchRegRecomentationApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchRegRecomentation\\GetBranchRegRecomentationApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchRegRecomentation\\GetBranchRegRecomentationApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchRegRecomentation\\GetBranchRegRecomentationApi.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:55:22.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetBranchRequestDetailsApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchRequestDetails\\GetBranchRequestDetailsApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchRequestDetails\\GetBranchRequestDetailsApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchRequestDetails\\GetBranchRequestDetailsApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetBranchRequestDetails\\GetBranchRequestDetailsApi.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAUwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:55:22.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetFirmNameApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetFirmName\\GetFirmNameApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetFirmName\\GetFirmNameApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetFirmName\\GetFirmNameApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetFirmName\\GetFirmNameApi.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAcwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:55:22.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetPunchingDetailsApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetPunchingDetails\\GetPunchingDetailsApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetPunchingDetails\\GetPunchingDetailsApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetPunchingDetails\\GetPunchingDetailsApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\GetPunchingDetails\\GetPunchingDetailsApi.cs",
+              "ViewState": "AQIAANAAAAAAAAAAAAAUwCIAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:54:49.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PunchingSplashApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\PunchSplash\\PunchingSplashApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\PunchSplash\\PunchingSplashApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\PunchSplash\\PunchingSplashApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\PunchSplash\\PunchingSplashApi.cs",
+              "ViewState": "AQIAAFAAAAAAAAAAAAAwwDgAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T03:17:45.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegistrationApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\RegistrationSplash\\RegistrationApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\RegistrationSplash\\RegistrationApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\RegistrationSplash\\RegistrationApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\RegistrationSplash\\RegistrationApi.cs",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAwwBAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:55:22.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RejectRequestApi.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\RejectRequest\\RejectRequestApi.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\RejectRequest\\RejectRequestApi.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\RejectRequest\\RejectRequestApi.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\RejectRequest\\RejectRequestApi.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAIwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:55:22.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GoMonth.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\DateFormat\\GoMonth.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\DateFormat\\GoMonth.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\DateFormat\\GoMonth.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\DateFormat\\GoMonth.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:35:41.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PostPunchingDetailsData.cs",
+              "DocumentMoniker": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\PostPunchingDetails\\PostPunchingDetailsData.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\PostPunchingDetails\\PostPunchingDetailsData.cs",
+              "ToolTip": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EmployeeModelClass\\PostPunchingDetails\\PostPunchingDetailsData.cs",
+              "RelativeToolTip": "EMPLOYEE_PUNCHING\\EmployeeModelClass\\PostPunchingDetails\\PostPunchingDetailsData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T04:49:42.042Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

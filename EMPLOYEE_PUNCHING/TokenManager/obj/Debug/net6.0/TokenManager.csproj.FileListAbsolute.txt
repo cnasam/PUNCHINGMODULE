@@ -1,0 +1,84 @@
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.deps.json
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\bin\Debug\net6.0\TokenManager.pdb
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.AssemblyReference.cache
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfoInputs.cache
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.AssemblyInfo.cs
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.csproj.CoreCompileInputs.cache
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\refint\TokenManager.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\TokenManager.pdb
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\TokenManager\obj\Debug\net6.0\ref\TokenManager.dll

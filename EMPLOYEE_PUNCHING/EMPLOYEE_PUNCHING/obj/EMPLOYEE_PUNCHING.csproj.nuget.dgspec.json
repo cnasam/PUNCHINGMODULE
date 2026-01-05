@@ -1,0 +1,284 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj": {}
+  },
+  "projects": {
+    "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj",
+        "projectName": "EMPLOYEE_PUNCHING",
+        "projectPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING.csproj",
+        "packagesPath": "C:\\Users\\100905\\.nuget\\packages\\",
+        "outputPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\EMPLOYEE_PUNCHING\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\100905\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\RedisCacheDemo\\RedisCacheDemo.csproj": {
+                "projectPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\RedisCacheDemo\\RedisCacheDemo.csproj"
+              },
+              "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\TokenManager\\TokenManager.csproj": {
+                "projectPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\TokenManager\\TokenManager.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.11, )"
+            },
+            "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": {
+              "target": "Package",
+              "version": "[1.19.6, )"
+            },
+            "Minio": {
+              "target": "Package",
+              "version": "[4.0.6, )"
+            },
+            "Newtonsoft.Json.Bson": {
+              "target": "Package",
+              "version": "[1.0.2, )"
+            },
+            "Oracle.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.21.61, )"
+            },
+            "Serilog": {
+              "target": "Package",
+              "version": "[2.12.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            },
+            "System.IO.Compression": {
+              "target": "Package",
+              "version": "[4.3.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.300\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\RedisCacheDemo\\RedisCacheDemo.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\RedisCacheDemo\\RedisCacheDemo.csproj",
+        "projectName": "RedisCacheDemo",
+        "projectPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\RedisCacheDemo\\RedisCacheDemo.csproj",
+        "packagesPath": "C:\\Users\\100905\\.nuget\\packages\\",
+        "outputPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\RedisCacheDemo\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\100905\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[7.5.2, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.7.23, )"
+            },
+            "System.Configuration.ConfigurationManager": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.300\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\TokenManager\\TokenManager.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\TokenManager\\TokenManager.csproj",
+        "projectName": "TokenManager",
+        "projectPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\TokenManager\\TokenManager.csproj",
+        "packagesPath": "C:\\Users\\100905\\.nuget\\packages\\",
+        "outputPath": "D:\\PUNCHINGMODULE_UAT\\macom_punchinglive\\EMPLOYEE_PUNCHING\\TokenManager\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\100905\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[7.5.2, )"
+            },
+            "System.Configuration.ConfigurationManager": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[7.5.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.300\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

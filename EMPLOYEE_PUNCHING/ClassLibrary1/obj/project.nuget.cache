@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "XTUdOL7BJ1MI5oP3KJlhEhshz5Vt8rysoV3+5cdo4HlvcChG83cRmEHMHr83wWYCdvmDf/x0hI4eYRVTPD5Mzg==",
+  "success": true,
+  "projectFilePath": "D:\\MACOM_PUNCHING\\EMPLOYEE_PUNCHING\\ClassLibrary1\\TokenManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\100827\\.nuget\\packages\\microsoft.identitymodel.abstractions\\7.5.2\\microsoft.identitymodel.abstractions.7.5.2.nupkg.sha512",
+    "C:\\Users\\100827\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\7.5.2\\microsoft.identitymodel.jsonwebtokens.7.5.2.nupkg.sha512",
+    "C:\\Users\\100827\\.nuget\\packages\\microsoft.identitymodel.logging\\7.5.2\\microsoft.identitymodel.logging.7.5.2.nupkg.sha512",
+    "C:\\Users\\100827\\.nuget\\packages\\microsoft.identitymodel.tokens\\7.5.2\\microsoft.identitymodel.tokens.7.5.2.nupkg.sha512",
+    "C:\\Users\\100827\\.nuget\\packages\\system.configuration.configurationmanager\\8.0.0\\system.configuration.configurationmanager.8.0.0.nupkg.sha512",
+    "C:\\Users\\100827\\.nuget\\packages\\system.identitymodel.tokens.jwt\\7.5.2\\system.identitymodel.tokens.jwt.7.5.2.nupkg.sha512",
+    "C:\\Users\\100827\\.nuget\\packages\\system.security.cryptography.protecteddata\\8.0.0\\system.security.cryptography.protecteddata.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

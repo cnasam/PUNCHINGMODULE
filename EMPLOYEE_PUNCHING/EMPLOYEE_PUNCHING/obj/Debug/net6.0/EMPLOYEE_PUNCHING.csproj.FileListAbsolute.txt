@@ -1,0 +1,549 @@
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\App.Config
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.Development.json
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.json
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.exe
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll.config
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.deps.json
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.runtimeconfig.json
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Humanizer.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Serilog.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.AssemblyReference.cache
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.GeneratedMSBuildEditorConfig.editorconfig
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfoInputs.cache
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfo.cs
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.CoreCompileInputs.cache
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cs
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cache
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.build.json
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.development.json
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.EMPLOYEE_PUNCHING.Microsoft.AspNetCore.StaticWebAssets.props
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.build.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.pack.json
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\scopedcss\bundle\EMPLOYEE_PUNCHING.styles.css
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE.D4AC49F7.Up2Date
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\refint\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.genruntimeconfig.cache
+D:\MACOM_PUNCHING\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\ref\EMPLOYEE_PUNCHING.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\App.Config
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.Development.json
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.json
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.exe
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll.config
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.deps.json
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.runtimeconfig.json
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Crc32.NET.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Humanizer.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.OpenApi.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Minio.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Serilog.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\StackExchange.Redis.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Drawing.Common.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.Linq.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Permissions.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Windows.Extensions.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.pdb
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.pdb
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.AssemblyReference.cache
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.GeneratedMSBuildEditorConfig.editorconfig
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfoInputs.cache
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfo.cs
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.CoreCompileInputs.cache
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cs
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cache
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.build.json
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.development.json
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.EMPLOYEE_PUNCHING.Microsoft.AspNetCore.StaticWebAssets.props
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.build.EMPLOYEE_PUNCHING.props
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.EMPLOYEE_PUNCHING.props
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.EMPLOYEE_PUNCHING.props
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.pack.json
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\scopedcss\bundle\EMPLOYEE_PUNCHING.styles.css
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE.D4AC49F7.Up2Date
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\refint\EMPLOYEE_PUNCHING.dll
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.genruntimeconfig.cache
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+E:\MacomPunching\PunchingUat_Git\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\ref\EMPLOYEE_PUNCHING.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.AssemblyReference.cache
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.GeneratedMSBuildEditorConfig.editorconfig
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfoInputs.cache
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfo.cs
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.CoreCompileInputs.cache
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cs
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cache
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\refint\EMPLOYEE_PUNCHING.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\App.Config
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.Development.json
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.json
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.exe
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll.config
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.deps.json
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.runtimeconfig.json
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Crc32.NET.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Humanizer.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Minio.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Serilog.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.dll
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.pdb
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.build.json
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.development.json
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.EMPLOYEE_PUNCHING.Microsoft.AspNetCore.StaticWebAssets.props
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.build.EMPLOYEE_PUNCHING.props
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.EMPLOYEE_PUNCHING.props
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.EMPLOYEE_PUNCHING.props
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.pack.json
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\scopedcss\bundle\EMPLOYEE_PUNCHING.styles.css
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE.D4AC49F7.Up2Date
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.genruntimeconfig.cache
+D:\PunchGit\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\ref\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\App.Config
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.Development.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.exe
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll.config
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.deps.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.runtimeconfig.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Crc32.NET.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Humanizer.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Minio.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Serilog.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.AssemblyReference.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.GeneratedMSBuildEditorConfig.editorconfig
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfoInputs.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfo.cs
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.CoreCompileInputs.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cs
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.build.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.development.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.EMPLOYEE_PUNCHING.Microsoft.AspNetCore.StaticWebAssets.props
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.build.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.pack.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\scopedcss\bundle\EMPLOYEE_PUNCHING.styles.css
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE.D4AC49F7.Up2Date
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\refint\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.genruntimeconfig.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\ref\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\App.Config
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.Development.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.exe
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll.config
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.deps.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.runtimeconfig.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Crc32.NET.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Humanizer.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Minio.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Serilog.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.AssemblyReference.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.GeneratedMSBuildEditorConfig.editorconfig
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfoInputs.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfo.cs
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.CoreCompileInputs.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cs
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.build.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.development.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.EMPLOYEE_PUNCHING.Microsoft.AspNetCore.StaticWebAssets.props
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.build.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.pack.json
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\scopedcss\bundle\EMPLOYEE_PUNCHING.styles.css
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE.D4AC49F7.Up2Date
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\refint\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.genruntimeconfig.cache
+D:\MACOM_PUNCHING\Employee_punching_clone\punching-module - Copy_UAT\punching-module\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\ref\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.Development.json
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.json
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\App.Config
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.exe
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll.config
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.deps.json
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.runtimeconfig.json
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Crc32.NET.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Humanizer.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Minio.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Serilog.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.pdb
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.AssemblyReference.cache
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.GeneratedMSBuildEditorConfig.editorconfig
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfoInputs.cache
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfo.cs
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.CoreCompileInputs.cache
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cs
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cache
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.build.json
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.development.json
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.EMPLOYEE_PUNCHING.Microsoft.AspNetCore.StaticWebAssets.props
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.build.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.EMPLOYEE_PUNCHING.props
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.pack.json
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\scopedcss\bundle\EMPLOYEE_PUNCHING.styles.css
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE.D4AC49F7.Up2Date
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\refint\EMPLOYEE_PUNCHING.dll
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.genruntimeconfig.cache
+D:\MACOM_PUNCHING\PUNCHING MODULE _UAT GIT CODE\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\ref\EMPLOYEE_PUNCHING.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\App.Config
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.Development.json
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\appsettings.json
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.exe
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll.config
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.deps.json
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.runtimeconfig.json
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Crc32.NET.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Humanizer.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Minio.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.EntityFrameworkCore.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Serilog.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Reactive.Linq.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\linux\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\osx\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp2.0\System.DirectoryServices.Protocols.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\RedisCacheDemo.pdb
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\bin\Debug\net6.0\TokenManager.pdb
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.AssemblyReference.cache
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.GeneratedMSBuildEditorConfig.editorconfig
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfoInputs.cache
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.AssemblyInfo.cs
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.csproj.CoreCompileInputs.cache
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cs
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.MvcApplicationPartsAssemblyInfo.cache
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.build.json
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.development.json
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.EMPLOYEE_PUNCHING.Microsoft.AspNetCore.StaticWebAssets.props
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.build.EMPLOYEE_PUNCHING.props
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.EMPLOYEE_PUNCHING.props
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.EMPLOYEE_PUNCHING.props
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\staticwebassets.pack.json
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\scopedcss\bundle\EMPLOYEE_PUNCHING.styles.css
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE.D4AC49F7.Up2Date
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\refint\EMPLOYEE_PUNCHING.dll
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.pdb
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\EMPLOYEE_PUNCHING.genruntimeconfig.cache
+D:\PUNCHINGMODULE_UAT\macom_punchinglive\EMPLOYEE_PUNCHING\EMPLOYEE_PUNCHING\obj\Debug\net6.0\ref\EMPLOYEE_PUNCHING.dll
